@@ -4,7 +4,7 @@ If you want texter to recalculate the textsize on a new page, you separate it by
 
 By default, text is centered on screen. You may use additional spaces at the beginning or end of a line to shift your text to left/right, or additional Linefeeds the beginning or end of a page to shift your text up and down. But setting align in style definitions is probably a better option. 
 
-style- `{}`, image- `<>` and short-definitions `[]` may be placed anywhere between the text. So change whatever and wherever you want. But some definitions may lead to undesired or weird results
+style- `{}`, image- `<>` and short-definitions `[]` may be placed anywhere between the text. So change whatever and wherever you want. But some definitions may stretch the Texter engine too far, resulting in undesired or weird results. There still may be some bugs inside i didn't approach yet.
 
 Finally, with the word-separator `|` you can split a word into pieces making Texter regard every piece as a single word while using arrow keys.
 
