@@ -4,7 +4,7 @@ The only prerequisite to use Texter is the ability to use a text editor, prefera
 possessing some seamless-textures to use on your texts will give your performances a decent look.   
 
 # Contents
-* beginners walkthrough
+* [Beginners Walkthrough](Beginners-Walkthrough)
 * text flow controls
 * style-definitions {} 
 * layer definitions 
