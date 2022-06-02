@@ -5,7 +5,7 @@ possessing some seamless-textures to use on your texts will give your performanc
 
 # Contents
 * [Beginners Walkthrough](Beginners-Walkthrough)
-* text flow controls
+* [Text-Flow Controls](Text-Flow-Controls)
 * style-definitions {} 
 * layer definitions 
 * image-definitions <>
