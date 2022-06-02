@@ -1,4 +1,4 @@
-Texter just displays text. It recognizes `[Return]`s as linefeeds, `---`as new-page's and it makes the given text fit on screen inside the given margins (default: 10%). Texter grabs the longest line in the given text, makes it fit inside the given Marigns on screen and then uses the resulting font-size for all the other lines. Even beyond pages seperated by `---`.
+Texter just displays text. It recognizes `[Return]`'s as linefeeds, `---` as new-page's and it makes the given text fit on screen inside the given margins (default: 10%). Texter grabs the longest line in the given text, makes it fit inside the given Marigns on screen and then uses the resulting font-size for all the other lines. Even beyond pages seperated by `---`.
 
 If you want texter to recalculate the textsize on a new page, you separate it by `----` instead by `---`.
 
