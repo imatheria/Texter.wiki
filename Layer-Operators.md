@@ -1,4 +1,4 @@
-### Fill
+## Fill
 
 Example:
 ```
@@ -67,7 +67,7 @@ displace a phrase by the given x and y values.
 
 ---
 
-### Stroke
+## Stroke
 
 Example:
 ```
@@ -134,8 +134,7 @@ displace a phrase by the given x and y values.
 
 ---
 
-
-### Blur
+## Blur
 
 Example:
 ```
@@ -208,4 +207,27 @@ displace painting by the given x and y values.
 
 ---
 
+## Texture
 
+Example:
+```
+layer: {
+  blur: { 
+    size: 1,
+  }
+  texture: {
+    image: seamless_texture.jpg
+} }
+```
+Short-syntax equivalent:
+```
+layer: {
+  blur( 0.5ex )
+  texture( seamless_texture.jpg )
+}
+```
+paints will be overlayed with texture. The alpha channel of the given painting will be kept while its color will disappear, it becomes textured. Thus, we can omit color definition for the blur-operation (default color will be used) because it wont be seen anyway. 
+
+The following `key: values`'s are defined for **texture**'s:
+
+---
