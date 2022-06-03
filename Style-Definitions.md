@@ -27,6 +27,7 @@ If an operator doesn't define a color, this one is used.
 
 ---
 **linespacing: \<distance\>**
+
 Example:
 ```
 linespacing: .15
@@ -64,6 +65,7 @@ define the alignment of text
 
 ---
 **fade: \<time\> | \<time\> \<time\> | \<time\> \<events\> \<time\> | \<envelope\>**
+
 Example
 ```
 fade: 3
@@ -78,6 +80,7 @@ See [defining fades]()
 
 ---
 **drift: \<x\> \<y\> \<scale\> \<rotation\>**
+
 Example
 ```
 drift: 0 0 .1 0
@@ -90,6 +93,7 @@ See [defining drifts]()
 
 ---
 **alpha: \<opacity\>**
+
 Example
 ```
 alpha: .5
