@@ -211,6 +211,8 @@ displace painting by the given x and y values.
 
 ## Texture
 
+Since a texture keeps the alpha channel of the underlying painting, applying texture operation on an empty canvas will result in nothing visible, so you'll need to have an painting operation (fill, stroke or blur) before applying a texture.
+
 Example:
 ```
 layer: {
@@ -236,6 +238,17 @@ The following `key: values`'s are defined for **texture**'s:
 **image: \<filename\>**
 
 defines the (seamless) image file.
+
+---
+**alpha: \<opacity\>**
+
+Example
+```
+alpha: .5
+```
+
+defines the opacity of texture in the overlay operation. If it is below 1.0, the colors of the underlying paint will stay visible.
+Provide a value between 0 and 1.
 
 ---
 **blending: \<blending-mode\>**
