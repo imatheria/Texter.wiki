@@ -1,10 +1,15 @@
-background image definitions are placed inside <> braces 
+style definitions are placed inside <> braces 
 
-The following keys are defined for styles:
+The following `key: values`'s are defined for styles:
 
 ---
 ### font: \<font\> | \<filename\>
 
+Example
+```
+font: Sans-Serif
+font: examples/fonts/my_font.ttf
+```
 if value is an existing font on the system or in the browser, it is used. Otherwise value is treatened as a filename. filename can include a path. Texter always will try to load files from the server. If it is not there, it wont throw anb error, it just waits for you to drop the file.
 
 ---
