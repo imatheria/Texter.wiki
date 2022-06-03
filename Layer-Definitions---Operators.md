@@ -55,6 +55,7 @@ Example:
 defines blending mode of the canvas operation.
 
 -> see [Canvas blendings](Canvas-Blendings)
+
 ---
 **offset: <x> <y>**
 
