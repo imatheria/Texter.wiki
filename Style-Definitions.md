@@ -5,7 +5,7 @@ The following `key: values`'s are defined for styles:
 ---
 ### font: \<font\> | \<filename\>
 
-Example
+Example:
 ```
 font: Sans-Serif
 font: my_font.ttf
@@ -16,7 +16,7 @@ if value is an existing font on the system or in the browser, it is used. Otherw
 ---
 ### color: #RGB | #RGBA | #RRGGBB | #RRGGBBAA 
 
-Example
+Example:
 ```
 color: #FC8
 color: #FFF6
@@ -27,12 +27,18 @@ If an operator doesn't define a color, this one is used.
 
 ---
 ### linespacing: \<distance\>
+Example:
+```
+linespacing: .15
+```
 
-distance added between lines. Can be negative. Default unit is `em`
+distance added between lines. Can be negative. Default unit is `ex`
 (-> see [unit guide](Unit-Guide) ) 
 
 ---
-### margin: \<all\> | \<x\> \<y\> | \<top\> \<right\> \<bottom\> \<left\><br>margin-top: \<distance\><br>margin-right: \<distance\><br>margin-bottom: \<distance\><br>margin-left: \<distance\>
+### margin: \<all\> | \<x\> \<y\> | \<top\> \<right\> \<bottom\> \<left\><br>margin-top: \<distance\><br>margin-right: \<distance\><br>margin-bottom: \<distance\><br>mcolor: #FFF6
+color: #7fca39
+argin-left: \<distance\>
 
 Example
 ```
@@ -74,8 +80,23 @@ See [defining fades]()
 
 ---
 ### drift: \<x\> \<y\> \<scale\> \<rotation\>
+Example
+```
+drift: 0 0 .1 0
+drift: 4 1 0 .2
+```
 
 defines the default drift. If a layer does not provide its own drift definition, this one is used.
 
 See [defining drifts]()
+
+---
+### alpha: \<opacity\>Example
+```
+alpha: .5
+```
+
+defines the default opacity. If a layer does not provide its own alpha, this one is used.
+provide a value between 0 and 1.
+
 
