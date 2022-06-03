@@ -1,4 +1,4 @@
-### fill
+### Fill
 
 Example:
 ```
@@ -56,7 +56,7 @@ defines blending mode of the canvas operation.
 -> see [Canvas blendings](Canvas-Blendings)
 
 ---
-**offset: <x> <y>**
+**offset: \<x\> \<y\>**
 
 Example:
 ```
@@ -67,7 +67,7 @@ displace a phrase by the given x and y values.
 
 ---
 
-###Stroke
+### Stroke
 
 Example:
 ```
@@ -90,17 +90,24 @@ paints stroked text with the given color, alpha and thickness.
 The following `key: values`'s are defined for **stroke**'s:
 
 ---
-**color: **
+**color: #RGB | #RGBA | #RRGGBB | #RRGGBBAA**
+
+Example:
+```
+color: #FC8
+color: #FFF6
+color: #7fca39
+```
 
 defines stroke color.
 
 ---
-**thickness: <size>**
+**thickness: \<size\>**
 
 defines thickness of the stroke. Default unit is `pt`.
 
 ---
-**alpha: <opacity>**
+**alpha: \<opacity\>**
 
 defines opacity of the canvas operation.
 
@@ -116,7 +123,7 @@ defines blending mode of the canvas operation.
 
 -> see [Canvas blendings](Canvas-Blendings)
 ---
-**offset: <x> <y>**
+**offset: \<x\> \<y\>**
 
 Example:
 ```
@@ -164,22 +171,22 @@ Description:
 Have a look at them in a [example]().
 
 ---
-**size: <size>**
+**size: \<size\>**
 
 defines size / boundary of the blur. Default unit is `em`.
 
 ---
-**color: **
+**color: #RGB | #RGBA | #RRGGBB | #RRGGBBAA**
 
 defines blur color.
 
 ---
-**thickness: <size>**
+**thickness: \<size\>**
 
 defines thickness of the underlying stroke for the blur. Default unit is `pt`.
 
 ---
-**alpha: <opacity>**
+**alpha: \<opacity\>**
 
 defines opacity of the canvas operation.
 
@@ -190,7 +197,7 @@ defines blending mode of the canvas operation.
 
 -> see [Canvas blendings](Canvas-Blendings)
 ---
-**offset: <x> <y>**
+**offset: \<x\> \<y\>**
 
 Example:
 ```
