@@ -1,4 +1,4 @@
-style definitions are placed inside <> braces 
+style definitions are placed inside `{}` braces 
 
 The following `key: values`'s are defined for styles:
 
