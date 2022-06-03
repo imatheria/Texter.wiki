@@ -35,14 +35,27 @@ paints filled text with the given color and alpha.
 The following `key: values`'s are defined for **fill**'s:
 
 ---
-**color: **
+**color: #RGB | #RGBA | #RRGGBB | #RRGGBBAA**
+
+Example:
+```
+color: #FC8
+color: #FFF6
+color: #7fca39
+```
 
 defines fill color.
 
 ---
-**alpha: <opacity>**
+**alpha: \<opacity\>**
 
-defines opacity of the canvas operation.
+Example
+```
+alpha: .5
+```
+
+defines the default opacity. If a layer does not provide its own alpha, this one is used.
+provide a value between 0 and 1.
 
 ---
 **blending: \<blending-mode\>**
