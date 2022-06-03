@@ -36,9 +36,7 @@ distance added between lines. Can be negative. Default unit is `ex`
 (-> see [unit guide](Unit-Guide) ) 
 
 ---
-### margin: \<all\> | \<x\> \<y\> | \<top\> \<right\> \<bottom\> \<left\><br>margin-top: \<distance\><br>margin-right: \<distance\><br>margin-bottom: \<distance\><br>mcolor: #FFF6
-color: #7fca39
-argin-left: \<distance\>
+### margin: \<all\> | \<x\> \<y\> | \<top\> \<right\> \<bottom\> \<left\><br>margin-top: \<distance\><br>margin-right: \<distance\><br>margin-bottom: \<distance\><br>margin-left: \<distance\>
 
 Example
 ```
