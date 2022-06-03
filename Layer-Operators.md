@@ -122,6 +122,7 @@ Example:
 defines blending mode of the canvas operation.
 
 -> see [Canvas blendings](Canvas-Blendings)
+
 ---
 **offset: \<x\> \<y\>**
 
@@ -232,3 +233,13 @@ paints will be overlayed with texture. The alpha channel of the given painting w
 The following `key: values`'s are defined for **texture**'s:
 
 ---
+**image: \<filename\>**
+
+defines the (seamless) image file.
+
+---
+**blending: \<blending-mode\>**
+
+defines blending mode of the canvas operation.
+
+-> see [Canvas blendings](Canvas-Blendings)
