@@ -26,17 +26,13 @@ defines the default text color used in the underlying layers.
 If an operator doesn't define a color, this one is used.
 
 ---
-### linespacing: <distance>
+### linespacing: \<distance\>
 
 distance added between lines. Can be negative. Default unit is `em`
 (-> see [unit guide](Unit-Guide) ) 
 
 ---
-### margin: <all> | <x> <y> | <top> <right> <bottom> <left>
-### margin-top: <distance>
-### margin-right: <distance>
-### margin-bottom: <distance>
-### margin-left: <distance>
+### margin: \<all\> | \<x\> \<y\> | \<top\> \<right\> \<bottom\> \<left\><br>margin-top: \<distance\><br>margin-right: \<distance\><br>margin-bottom: \<distance\><br>margin-left: \<distance\>
 
 Example
 ```
@@ -51,9 +47,7 @@ defines the minimum space between screen borders and text. Either apply one valu
 
 
 ---
-### align: center | left | right | top | bottom
-### align-x: left | right | center
-### align-y: top | bottom | center
+### align: center | left | right | top | bottom<br> align-x: left | right | center<br> align-y: top | bottom | center
 
 Example
 ```
@@ -65,7 +59,7 @@ align-y: center
 define the alignment of text 
 
 ---
-### fade: <time> | <time> <time> | <time> <events> <time> | <envelope>
+### fade: \<time\> | \<time\> \<time\> | \<time\> \<events\> \<time\> | \<envelope\>
 Example
 ```
 fade: 3
@@ -79,7 +73,7 @@ defines the default fade. If a layer does not provide its own fade definition, t
 See [defining fades]()
 
 ---
-### drift: <x> <y> <scale> <rotation>
+### drift: \<x\> \<y\> \<scale\> \<rotation\>
 
 defines the default drift. If a layer does not provide its own drift definition, this one is used.
 
