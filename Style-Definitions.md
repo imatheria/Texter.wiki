@@ -3,7 +3,7 @@ style definitions are placed inside `{}` braces
 The following `key: values`'s are defined for styles:
 
 ---
-### font: \<font\> | \<filename\>
+**font: \<font\> | \<filename\>**
 
 Example:
 ```
@@ -14,7 +14,7 @@ font: examples/fonts/my_font.ttf
 if value is an existing font on the system or in the browser, it is used. Otherwise value is treatened as a filename. filename can include a path. Texter always will try to load files from the server. If there is none, it wont throw an error but just wait for you to drop the requested file.
 
 ---
-### color: #RGB | #RGBA | #RRGGBB | #RRGGBBAA 
+**color: #RGB | #RGBA | #RRGGBB | #RRGGBBAA**
 
 Example:
 ```
@@ -26,7 +26,7 @@ defines the default text color used in the underlying layers.
 If an operator doesn't define a color, this one is used.
 
 ---
-### linespacing: \<distance\>
+**linespacing: \<distance\>**
 Example:
 ```
 linespacing: .15
@@ -36,7 +36,7 @@ distance added between lines. Can be negative. Default unit is `ex`
 (-> see [unit guide](Unit-Guide) ) 
 
 ---
-### margin: \<all\> | \<x\> \<y\> | \<top\> \<right\> \<bottom\> \<left\><br>margin-top: \<distance\><br>margin-right: \<distance\><br>margin-bottom: \<distance\><br>margin-left: \<distance\>
+**margin: \<all\> | \<x\> \<y\> | \<top\> \<right\> \<bottom\> \<left\><br>margin-top: \<distance\><br>margin-right: \<distance\><br>margin-bottom: \<distance\><br>margin-left: \<distance\>**
 
 Example
 ```
@@ -51,7 +51,7 @@ defines the minimum space between screen borders and text. Either apply one valu
 
 
 ---
-### align: center | left | right | top | bottom<br> align-x: left | right | center<br> align-y: top | bottom | center
+**align: center | left | right | top | bottom<br> align-x: left | right | center<br> align-y: top | bottom | center**
 
 Example
 ```
@@ -63,7 +63,7 @@ align-y: center
 define the alignment of text 
 
 ---
-### fade: \<time\> | \<time\> \<time\> | \<time\> \<events\> \<time\> | \<envelope\>
+**fade: \<time\> | \<time\> \<time\> | \<time\> \<events\> \<time\> | \<envelope\>**
 Example
 ```
 fade: 3
@@ -77,7 +77,7 @@ defines the default fade. If a layer does not provide its own fade definition, t
 See [defining fades]()
 
 ---
-### drift: \<x\> \<y\> \<scale\> \<rotation\>
+**drift: \<x\> \<y\> \<scale\> \<rotation\>**
 Example
 ```
 drift: 0 0 .1 0
@@ -89,7 +89,8 @@ defines the default drift. If a layer does not provide its own drift definition,
 See [defining drifts]()
 
 ---
-### alpha: \<opacity\>Example
+**alpha: \<opacity\>**
+Example
 ```
 alpha: .5
 ```
