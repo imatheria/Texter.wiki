@@ -153,9 +153,9 @@ layer: {
 }
 ```
 
-paints stroked text with the given color, alpha and thickness. 
+paints blurred text with the given color, alpha and size. 
 
-The following `key: values`'s are defined for **stroke**'s:
+The following `key: values`'s are defined for **blur**'s:
 
 ---
 **type: css | linear | thin | bold | star**
@@ -195,6 +195,7 @@ defines opacity of the canvas operation.
 defines blending mode of the canvas operation.
 
 -> see [Canvas blendings](Canvas-Blendings)
+
 ---
 **offset: \<x\> \<y\>**
 
